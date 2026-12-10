@@ -88,8 +88,8 @@
     <!-- Subtitle -->
     <text x="450" y="166" text-anchor="middle"
           font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif"
-          font-size="14" font-weight="600" letter-spacing="3.5" fill="#9CA3AF">
-      МОДЫ <tspan fill="#EF4444">•</tspan> РУСИФИКАТОРЫ <tspan fill="#EF4444">•</tspan> УТИЛИТЫ ДЛЯ ПК
+          font-size="13.5" font-weight="600" letter-spacing="3" fill="#9CA3AF">
+      ПЛАГИНЫ CS 1.6 &amp; CS:S v34 <tspan fill="#EF4444">•</tspan> МОДЫ <tspan fill="#EF4444">•</tspan> РУСИФИКАТОРЫ
     </text>
   </g>
 
